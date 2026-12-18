@@ -88,8 +88,8 @@ const HeroShapeSplit = ({
       className={cn("relative overflow-x-clip text-foreground", className)}
     >
       <div className="relative min-h-svh overflow-hidden">
-        <div className="relative mx-auto flex min-h-svh w-[var(--container)] flex-col pb-[clamp(4rem,12svh,7rem)] pt-[clamp(6.5rem,15svh,10rem)] lg:pt-[clamp(7rem,17svh,10rem)]">
-          <div className="relative z-10 flex flex-col items-start lg:w-1/2 lg:pr-[var(--gap)]">
+        <div className="relative mx-auto flex min-h-svh w-[var(--container)] flex-col justify-center pb-[clamp(4rem,12svh,7rem)] pt-[clamp(6.5rem,15svh,10rem)] lg:flex-row lg:items-center lg:justify-between lg:gap-[var(--gap)] lg:pt-[clamp(7rem,17svh,10rem)]">
+          <div className="relative z-10 flex flex-col items-start lg:w-7/12 lg:pr-[var(--gap)]">
             <div className="flex items-center gap-[0.875rem] font-mono text-[length:var(--text-label)] uppercase leading-[1.5]">
               <p className="sr-only">{tag}</p>
               <div aria-hidden="true" className="flex whitespace-nowrap">
@@ -141,6 +141,23 @@ const HeroShapeSplit = ({
                 {secondaryButton && <RollLink {...secondaryButton} show={go} delay={0.26} />}
               </div>
             )}
+          </div>
+
+          <div className="relative z-10 mt-10 flex items-center justify-center lg:mt-0 lg:w-5/12">
+            <motion.div
+              initial={reduce ? false : { opacity: 0, scale: 0.85, y: 24 }}
+              animate={go ? { opacity: 1, scale: 1, y: 0 } : undefined}
+              transition={{ duration: slow, ease, delay: 0.35 }}
+              className="relative flex items-center justify-center p-4 lg:p-8"
+            >
+              <div className="absolute inset-0 rounded-full bg-[#0099ff]/20 blur-3xl pointer-events-none" />
+              <img
+                src="https://storage.googleapis.com/webild/users/user_3NchH6Tsj2pyWyDF08xmS1ao0yu/uploaded-1797598432123-7gath47t.png"
+                alt="SIRIUS STAR GROUP 3D Mark"
+                decoding="async"
+                className="relative z-10 max-h-[260px] w-auto max-w-[240px] object-contain drop-shadow-[0_20px_45px_rgba(0,153,255,0.45)] transition-transform duration-700 hover:scale-105 sm:max-h-[320px] sm:max-w-[300px] lg:max-h-[420px] lg:max-w-[380px]"
+              />
+            </motion.div>
           </div>
 
           {scrollLabel && (
