@@ -174,46 +174,46 @@ export default function HomePage() {
           title="Кейсы и проекты"
           items={[
             {
-              title: "BEVERLEE",
-              category: "Конференция",
-              description: "Масштабная конференция на 2500 участников в Алматы.",
-              imageSrc: "https://img.b2bpic.net/free-photo/full-shot-man-playing-saxophone-stage_23-2149247148.jpg",
-              imageAlt: "Full shot man playing the saxophone on stage"
+              title: "Концерты",
+              category: "Ивенты & Фестивали",
+              description: "Организация концертов и фестивалей",
+              imageSrc: "https://img.b2bpic.net/free-photo/colorful-blurred-optical-fiber-lights_23-2148241292.jpg",
+              imageAlt: "Colorful blurred optical fiber lights"
             },
             {
-              title: "TOD'S",
-              category: "Реклама",
-              description: "Комплексная рекламная кампания для премиального бренда.",
-              imageSrc: "https://img.b2bpic.net/free-photo/black-white-portrait-beautiful-woman-posing-indoors-dress_23-2149630163.jpg",
-              imageAlt: "Black and white portrait of beautiful woman posing indoors in a dress"
+              title: "Мероприятия",
+              category: "Корпоратив & Спорт",
+              description: "Организация корпоративных и спортивных мероприятий",
+              imageSrc: "https://img.b2bpic.net/free-photo/sitting-musician-playing-piano_23-2148673656.jpg",
+              imageAlt: "Sitting musician playing piano"
             },
             {
-              title: "LED",
-              category: "Инсталляция",
-              description: "Проектирование и высокотехнологичный монтаж LED-экранов.",
-              imageSrc: "https://img.b2bpic.net/free-photo/empty-clubbing-stage-with-dj-station_482257-79297.jpg",
-              imageAlt: "Empty clubbing stage with DJ station"
+              title: "Букинг",
+              category: "Зарубежные артисты",
+              description: "Букинг зарубежных артистов",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-people-playing-music-stage_23-2149247157.jpg",
+              imageAlt: "Close up people playing music on stage"
             },
             {
-              title: "Свадьба",
-              category: "Частное событие",
-              description: "Эксклюзивное торжественное событие полного цикла под ключ.",
-              imageSrc: "https://img.b2bpic.net/free-photo/bouquet-dining-table_1162-151.jpg",
-              imageAlt: "Bouquet on a dining table"
+              title: "LED экраны",
+              category: "Медиафасады",
+              description: "Установка медиафасадов и ЛЕД экранов",
+              imageSrc: "https://img.b2bpic.net/free-photo/illuminated-cityscape-shanghai_1359-799.jpg",
+              imageAlt: "illuminated cityscape in Shanghai"
             },
             {
-              title: "Ивент",
-              category: "Корпоратив",
-              description: "Международный корпоративный ивент высшего стандарта.",
-              imageSrc: "https://img.b2bpic.net/free-photo/people-taking-part-high-protocol-event_23-2150951283.jpg",
-              imageAlt: "People taking part of high protocol event"
+              title: "DOOH реклама",
+              category: "Цифровая реклама",
+              description: "Оператор цифровой наружной рекламы",
+              imageSrc: "https://img.b2bpic.net/free-photo/long-exposure-road_1137-160.jpg",
+              imageAlt: "Long exposure to the road"
             },
             {
               title: "Продакшн",
-              category: "Видеопроект",
-              description: "Креативная рекламная съёмка и видеопроизводство.",
-              imageSrc: "https://img.b2bpic.net/free-photo/process-creating-stand-up-comedy_23-2151058847.jpg",
-              imageAlt: "The process of creating stand up comedy"
+              category: "Ролики & Фильмы",
+              description: "Продакшн коммерческих роликов и художественных фильмов",
+              imageSrc: "https://img.b2bpic.net/free-photo/young-content-creator-man-filming-with-camera-slider-professional-rig_1268-17401.jpg",
+              imageAlt: "Young content creator man filming with camera on slider, professional rig"
             }
           ]}
         />
