@@ -170,8 +170,8 @@ export default function HomePage() {
 
       <div id="gallery" data-webild-section="GalleryWordPanels" data-webild-section-id="GalleryWordPanels-1" data-section="gallery" className="relative z-[45]" data-scene>
         <GalleryWordPanels
-          label="Портфолио"
-          title="Кейсы и проекты"
+          label="НАША ДЕЯТЕЛЬНОСТЬ"
+          title="Мы организаторы проектов"
           items={[
             {
               title: "Концерты",
