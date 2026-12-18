@@ -8,6 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarMenuPill
           brand="SIRIUS STAR GROUP"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NchH6Tsj2pyWyDF08xmS1ao0yu/uploaded-1797598733928-dma1q7vx.png"
           navItems={[
             {
               name: "О холдинге",
