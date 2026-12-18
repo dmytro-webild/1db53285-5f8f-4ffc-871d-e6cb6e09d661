@@ -174,46 +174,46 @@ export default function HomePage() {
           title="Кейсы и проекты"
           items={[
             {
-              title: "BEVERLEE",
-              category: "Конференция",
-              description: "Масштабная конференция на 2500 участников в Алматы.",
-              imageSrc: "https://img.b2bpic.net/free-photo/full-shot-man-playing-saxophone-stage_23-2149247148.jpg",
-              imageAlt: "Full shot man playing the saxophone on stage"
+              title: "Концерты",
+              category: "Ивенты & Фестивали",
+              description: "Организация концертов и фестивалей",
+              imageSrc: "photo://concert stage lights festival performance",
+              imageAlt: "Организация концертов и фестивалей"
             },
             {
-              title: "TOD'S",
-              category: "Реклама",
-              description: "Комплексная рекламная кампания для премиального бренда.",
-              imageSrc: "https://img.b2bpic.net/free-photo/black-white-portrait-beautiful-woman-posing-indoors-dress_23-2149630163.jpg",
-              imageAlt: "Black and white portrait of beautiful woman posing indoors in a dress"
+              title: "Мероприятия",
+              category: "Корпоратив & Спорт",
+              description: "Организация корпоративных и спортивных мероприятий",
+              imageSrc: "photo://corporate event stage awards conference",
+              imageAlt: "Организация корпоративных и спортивных мероприятий"
             },
             {
-              title: "LED",
-              category: "Инсталляция",
-              description: "Проектирование и высокотехнологичный монтаж LED-экранов.",
-              imageSrc: "https://img.b2bpic.net/free-photo/empty-clubbing-stage-with-dj-station_482257-79297.jpg",
-              imageAlt: "Empty clubbing stage with DJ station"
+              title: "Букинг",
+              category: "Зарубежные артисты",
+              description: "Букинг зарубежных артистов",
+              imageSrc: "photo://music concert singer artist performance stage",
+              imageAlt: "Букинг зарубежных артистов"
             },
             {
-              title: "Свадьба",
-              category: "Частное событие",
-              description: "Эксклюзивное торжественное событие полного цикла под ключ.",
-              imageSrc: "https://img.b2bpic.net/free-photo/bouquet-dining-table_1162-151.jpg",
-              imageAlt: "Bouquet on a dining table"
+              title: "LED экраны",
+              category: "Медиафасады",
+              description: "Установка медиафасадов и ЛЕД экранов",
+              imageSrc: "photo://modern building led facade digital screen installation",
+              imageAlt: "Установка медиафасадов и ЛЕД экранов"
             },
             {
-              title: "Ивент",
-              category: "Корпоратив",
-              description: "Международный корпоративный ивент высшего стандарта.",
-              imageSrc: "https://img.b2bpic.net/free-photo/people-taking-part-high-protocol-event_23-2150951283.jpg",
-              imageAlt: "People taking part of high protocol event"
+              title: "DOOH реклама",
+              category: "Цифровая реклама",
+              description: "Оператор цифровой наружной рекламы",
+              imageSrc: "photo://digital outdoor billboard city advertising display",
+              imageAlt: "Оператор цифровой наружной рекламы"
             },
             {
               title: "Продакшн",
-              category: "Видеопроект",
-              description: "Креативная рекламная съёмка и видеопроизводство.",
-              imageSrc: "https://img.b2bpic.net/free-photo/process-creating-stand-up-comedy_23-2151058847.jpg",
-              imageAlt: "The process of creating stand up comedy"
+              category: "Ролики & Фильмы",
+              description: "Продакшн коммерческих роликов и художественных фильмов",
+              imageSrc: "photo://film production studio camera movie shooting set",
+              imageAlt: "Продакшн коммерческих роликов и художественных фильмов"
             }
           ]}
         />
