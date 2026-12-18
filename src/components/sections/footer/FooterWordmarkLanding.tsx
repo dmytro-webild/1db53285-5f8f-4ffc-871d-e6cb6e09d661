@@ -9,6 +9,7 @@ type Link = { text: string; href: string };
 type FooterWordmarkLandingProps = {
   brand?: string;
   mark?: string;
+  logoSrc?: string;
   links?: Link[];
   tagline?: string;
   copyright?: string;
@@ -19,6 +20,7 @@ type FooterWordmarkLandingProps = {
 export default function FooterWordmarkLanding({
   brand = "Ostra",
   mark,
+  logoSrc,
   links = [
     { text: "Privacy policy", href: "#" },
     { text: "Terms of use", href: "#" },
@@ -58,12 +60,14 @@ export default function FooterWordmarkLanding({
       <div className="kit-glass mx-auto flex w-[var(--container)] flex-col px-[1.375rem] pt-[1.375rem] lg:px-[clamp(2rem,3.5vw,3.5rem)] lg:pt-[clamp(2rem,3.5vw,3.5rem)]">
         <div ref={rowRef} className="flex text-[length:var(--text-display)]">
           <div ref={wordRef} aria-label={brand} role="img" className="flex w-max shrink-0 items-center gap-[0.2em]">
-            <img
-              src="https://storage.googleapis.com/webild/users/user_3NchH6Tsj2pyWyDF08xmS1ao0yu/uploaded-1797598733928-dma1q7vx.png"
-              alt=""
-              decoding="async"
-              className="inline-block h-[0.75em] w-auto object-contain drop-shadow-[0_4px_16px_rgba(0,153,255,0.4)]"
-            />
+            {logoSrc && (
+              <img
+                src={logoSrc}
+                alt=""
+                decoding="async"
+                className="inline-block h-[0.75em] w-auto object-contain drop-shadow-[0_4px_16px_rgba(0,153,255,0.4)]"
+              />
+            )}
             <p aria-hidden="true" className="whitespace-nowrap font-medium leading-[0.9] tracking-[-0.065em]">
               {brand}
             </p>
