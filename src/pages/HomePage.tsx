@@ -177,43 +177,43 @@ export default function HomePage() {
               title: "Концерты",
               category: "Ивенты & Фестивали",
               description: "Организация концертов и фестивалей",
-              imageSrc: "photo://concert stage lights festival performance",
-              imageAlt: "Организация концертов и фестивалей"
+              imageSrc: "https://img.b2bpic.net/free-photo/colorful-blurred-optical-fiber-lights_23-2148241292.jpg",
+              imageAlt: "Colorful blurred optical fiber lights"
             },
             {
               title: "Мероприятия",
               category: "Корпоратив & Спорт",
               description: "Организация корпоративных и спортивных мероприятий",
-              imageSrc: "photo://corporate event stage awards conference",
-              imageAlt: "Организация корпоративных и спортивных мероприятий"
+              imageSrc: "https://img.b2bpic.net/free-photo/sitting-musician-playing-piano_23-2148673656.jpg",
+              imageAlt: "Sitting musician playing piano"
             },
             {
               title: "Букинг",
               category: "Зарубежные артисты",
               description: "Букинг зарубежных артистов",
-              imageSrc: "photo://music concert singer artist performance stage",
-              imageAlt: "Букинг зарубежных артистов"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-people-playing-music-stage_23-2149247157.jpg",
+              imageAlt: "Close up people playing music on stage"
             },
             {
               title: "LED экраны",
               category: "Медиафасады",
               description: "Установка медиафасадов и ЛЕД экранов",
-              imageSrc: "photo://modern building led facade digital screen installation",
-              imageAlt: "Установка медиафасадов и ЛЕД экранов"
+              imageSrc: "https://img.b2bpic.net/free-photo/illuminated-cityscape-shanghai_1359-799.jpg",
+              imageAlt: "illuminated cityscape in Shanghai"
             },
             {
               title: "DOOH реклама",
               category: "Цифровая реклама",
               description: "Оператор цифровой наружной рекламы",
-              imageSrc: "photo://digital outdoor billboard city advertising display",
-              imageAlt: "Оператор цифровой наружной рекламы"
+              imageSrc: "https://img.b2bpic.net/free-photo/long-exposure-road_1137-160.jpg",
+              imageAlt: "Long exposure to the road"
             },
             {
               title: "Продакшн",
               category: "Ролики & Фильмы",
               description: "Продакшн коммерческих роликов и художественных фильмов",
-              imageSrc: "photo://film production studio camera movie shooting set",
-              imageAlt: "Продакшн коммерческих роликов и художественных фильмов"
+              imageSrc: "https://img.b2bpic.net/free-photo/young-content-creator-man-filming-with-camera-slider-professional-rig_1268-17401.jpg",
+              imageAlt: "Young content creator man filming with camera on slider, professional rig"
             }
           ]}
         />
