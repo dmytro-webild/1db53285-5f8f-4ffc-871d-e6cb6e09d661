@@ -20,7 +20,7 @@ const EXPO_OUT = [0.19, 1, 0.22, 1] as const;
 
 const NavbarMenuPill = ({
   brand = "Ostra",
-  logoSrc = "https://storage.googleapis.com/webild/users/user_3NchH6Tsj2pyWyDF08xmS1ao0yu/uploaded-1797598432123-7gath47t.png",
+  logoSrc = "https://storage.googleapis.com/webild/users/user_3NchH6Tsj2pyWyDF08xmS1ao0yu/uploaded-1797598733928-dma1q7vx.png",
   mark,
   navItems = [
     { name: "Studio", href: "#about" },

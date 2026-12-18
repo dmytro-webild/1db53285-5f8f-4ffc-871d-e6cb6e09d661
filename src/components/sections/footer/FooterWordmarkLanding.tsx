@@ -59,7 +59,7 @@ export default function FooterWordmarkLanding({
         <div ref={rowRef} className="flex text-[length:var(--text-display)]">
           <div ref={wordRef} aria-label={brand} role="img" className="flex w-max shrink-0 items-center gap-[0.2em]">
             <img
-              src="https://storage.googleapis.com/webild/users/user_3NchH6Tsj2pyWyDF08xmS1ao0yu/uploaded-1797598432123-7gath47t.png"
+              src="https://storage.googleapis.com/webild/users/user_3NchH6Tsj2pyWyDF08xmS1ao0yu/uploaded-1797598733928-dma1q7vx.png"
               alt=""
               decoding="async"
               className="inline-block h-[0.75em] w-auto object-contain drop-shadow-[0_4px_16px_rgba(0,153,255,0.4)]"
